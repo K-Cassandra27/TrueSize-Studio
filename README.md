@@ -34,7 +34,7 @@ Planned Windows features:
 
 ## Download
 
-Windows V1.0.0 is currently in preparation.
+**Release status: In development.** Windows V1.0.0 is currently in preparation; no installer is available yet.
 
 [View Releases](https://github.com/K-Cassandra27/TrueSize-Studio/releases)
 
