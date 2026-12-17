@@ -20,7 +20,7 @@ TrueSize Studio is a precision printing utility designed to turn images and PDFs
 
 ## Features
 
-Planned Windows features:
+Windows 1.0.0 · 64-bit
 
 - Exact physical dimensions
 - Large-format poster tiling
@@ -34,7 +34,11 @@ Planned Windows features:
 
 ## Download
 
-**Release status: In development.** Windows V1.0.0 is currently in preparation; no installer is available yet.
+**Windows 10 / 11 · x64 · v1.0.0**
+
+[Download installer (.exe)](https://github.com/K-Cassandra27/TrueSize-Studio/releases/download/v1.0.0/TrueSizeStudio-1.0.0-Setup.exe) · [Portable ZIP](https://github.com/K-Cassandra27/TrueSize-Studio/releases/download/v1.0.0/TrueSizeStudio-1.0.0-Portable.zip) · [SHA-256](./dist/1.0.0/SHA256.txt)
+
+Requires Microsoft Edge WebView2 Runtime. Files are unsigned. Select your language and click **Continue** on first launch. Print the calibration page at **Actual size (100%)** and measure both 100 mm lines before large jobs.
 
 [View Releases](https://github.com/K-Cassandra27/TrueSize-Studio/releases)
 
@@ -49,9 +53,9 @@ No ads. No subscriptions.
 
 TrueSize Studio 是一款精确尺寸打印与海报拼接软件，旨在帮助用户轻松完成大幅图片分页打印。
 
-软件计划支持实时预览、手动分页、打印校准、多语言及 PDF 导出。
+软件支持实时预览、手动分页、打印校准、多语言及 PDF 导出。
 
-Windows V1.0.0 正在准备中。
+Windows 10 / 11 64 位用户可在上方下载 1.0.0 安装版或便携版。文件未签名。首次打开选择 Chinese (Simplified) 并点击 Continue。打印前请按实际大小 100% 打印校准页，用直尺核对两条 100 mm 线段。
 
 ## Support
 
