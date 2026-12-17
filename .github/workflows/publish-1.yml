@@ -1,0 +1,21 @@
+name: Publish verified Windows 1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['dist/1.0.0/**', '.github/workflows/publish-1.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - working-directory: dist/1.0.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum --check SHA256.txt
+          gh release create v1.0.0 --target "$GITHUB_SHA" --title "TrueSize Studio 1.0.0 for Windows x64" --notes-file RELEASE.md TrueSizeStudio-1.0.0-Setup.exe TrueSizeStudio-1.0.0-Portable.zip SHA256.txt

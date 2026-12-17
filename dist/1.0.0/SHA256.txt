@@ -1,0 +1,2 @@
+a4b3ba72c85d7f8e99a6a35f904eb44e13ade45a252e3f9aa92932378e690d7a  TrueSizeStudio-1.0.0-Portable.zip
+41bdab3ac721b91291964966053e70f8572e1d15d81e201b2dff4e03c83d9f37  TrueSizeStudio-1.0.0-Setup.exe
